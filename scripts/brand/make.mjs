@@ -48,7 +48,7 @@ function card({ kicker, title, line, family, solo }) {
   const box = (art, cls, name, tag) => `
     <div class="box ${cls}">
       <div class="art">${boxArtSvg(art)}</div>
-      ${name ? `<div class="band"><span class="tag">${esc(tag)}</span><b${name.length > 20 ? ' class="long"' : ''}>${esc(name)}</b></div>` : ''}
+      ${name ? `<div class="band"><span class="tag">${esc(tag)}</span><b${name.length > 24 ? ' class="long xlong"' : name.length > 20 ? ' class="long"' : ''}>${esc(name)}</b></div>` : ''}
     </div>`;
   const long = title.length > 22;
   const veryLong = title.length > 34; // e.g. "The 100th Macy's Thanksgiving Day Parade": keep it to three lines
@@ -77,6 +77,7 @@ function card({ kicker, title, line, family, solo }) {
   .band b{font-family:Shrikhand;font-weight:400;font-size:25px;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .solo .band b{font-size:20px}
   .solo .band b.long{font-size:15px}
+  .solo .band b.xlong{font-size:13px}
   .tag{font-family:Oswald;font-weight:600;font-size:14px;letter-spacing:.12em;text-transform:uppercase;background:${PALETTE.ink};color:${PALETTE.cream};padding:3px 7px;border-radius:4px}
   .plank{position:absolute;left:620px;right:28px;top:596px;height:20px;border-radius:4px;background:linear-gradient(180deg,#a8723f,#8a5a33 40%,#5e3b1f)}
   .url{position:absolute;left:66px;bottom:30px;font-family:Oswald;font-weight:500;font-size:22px;letter-spacing:.08em;color:${PALETTE.muted}}
