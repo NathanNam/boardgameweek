@@ -48,6 +48,13 @@ const MOTIFS = {
   ball: () => `
     <circle cx="40" cy="40" r="36" fill="${PALETTE.paper}" stroke="${INK}" stroke-width="4"/>
     <path d="M18 12c10 14 10 42 0 56M62 12c-10 14-10 42 0 56" fill="none" stroke="${PALETTE.rust}" stroke-width="3.5" stroke-dasharray="5 4"/>`,
+  football: () => `
+    <g transform="rotate(-30 40 40)">
+      <ellipse cx="40" cy="40" rx="38" ry="23" fill="${PALETTE.rust}" stroke="${INK}" stroke-width="4"/>
+      <path d="M8 40h8M64 40h8" stroke="${PALETTE.paper}" stroke-width="4"/>
+      <path d="M26 40h28" stroke="${PALETTE.paper}" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M30 34v12M36 34v12M42 34v12M48 34v12" stroke="${PALETTE.paper}" stroke-width="3" stroke-linecap="round"/>
+    </g>`,
   none: () => '',
 };
 
