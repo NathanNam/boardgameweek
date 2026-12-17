@@ -55,6 +55,17 @@ const MOTIFS = {
       <path d="M26 40h28" stroke="${PALETTE.paper}" stroke-width="3.5" stroke-linecap="round"/>
       <path d="M30 34v12M36 34v12M42 34v12M48 34v12" stroke="${PALETTE.paper}" stroke-width="3" stroke-linecap="round"/>
     </g>`,
+  bolt: () => `
+    <circle cx="40" cy="40" r="36" fill="${PALETTE.paper}" stroke="${INK}" stroke-width="4"/>
+    <path d="M46 8 L22 44 H38 L32 72 L58 34 H42 Z" fill="${PALETTE.rust}" stroke="${INK}" stroke-width="3.5" stroke-linejoin="round"/>`,
+  worm: () => `
+    <g transform="translate(20 8) scale(.82)">
+    <circle cx="40" cy="40" r="37" fill="${PALETTE.mustardLt}" stroke="${INK}" stroke-width="4"/>
+    <circle cx="40" cy="40" r="25" fill="${INK}"/>
+    <g fill="${PALETTE.paper}" stroke="${INK}" stroke-width="1.5" stroke-linejoin="round">${[0, 45, 90, 135, 180, 225, 270, 315]
+      .map((a) => `<path d="M34 14 L46 14 L40 27Z" transform="rotate(${a} 40 40)"/>`).join('')}</g>
+    <circle cx="40" cy="40" r="7" fill="${PALETTE.rust}"/>
+    </g>`,
   none: () => '',
 };
 
