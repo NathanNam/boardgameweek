@@ -78,6 +78,7 @@ function card({ kicker, title, line, family, solo }) {
   .solo .band b{font-size:20px}
   .solo .band b.long{font-size:15px}
   .solo .band b.xlong{font-size:13px}
+  .fam .band b.xlong{font-size:19px}
   .tag{font-family:Oswald;font-weight:600;font-size:14px;letter-spacing:.12em;text-transform:uppercase;background:${PALETTE.ink};color:${PALETTE.cream};padding:3px 7px;border-radius:4px}
   .plank{position:absolute;left:620px;right:28px;top:596px;height:20px;border-radius:4px;background:linear-gradient(180deg,#a8723f,#8a5a33 40%,#5e3b1f)}
   .url{position:absolute;left:66px;bottom:30px;font-family:Oswald;font-weight:500;font-size:22px;letter-spacing:.08em;color:${PALETTE.muted}}
