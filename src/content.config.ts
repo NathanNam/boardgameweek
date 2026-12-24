@@ -22,7 +22,7 @@ const art = z.object({
   sup: z.string().max(3).optional(),
   /** Small caps caption along the bottom (rings style). */
   caption: z.string().max(28).optional(),
-  motif: z.enum(['diamond', 'dice', 'meeple', 'cards', 'pawn', 'ball', 'football', 'bolt', 'worm', 'none']).default('meeple'),
+  motif: z.enum(['diamond', 'dice', 'meeple', 'cards', 'pawn', 'ball', 'football', 'bolt', 'worm', 'bird', 'hex', 'none']).default('meeple'),
   background: color.optional(),
 });
 
