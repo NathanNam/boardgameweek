@@ -66,6 +66,22 @@ const MOTIFS = {
       .map((a) => `<path d="M34 14 L46 14 L40 27Z" transform="rotate(${a} 40 40)"/>`).join('')}</g>
     <circle cx="40" cy="40" r="7" fill="${PALETTE.rust}"/>
     </g>`,
+  bird: () => `
+    <g transform="translate(78 12) scale(-.85 .85)">
+    <path d="M8 44 C14 26 30 20 44 26 C50 14 62 10 74 12 C66 18 62 24 60 30 C64 44 54 62 34 64 C22 65 12 58 8 44Z"
+      fill="${PALETTE.paper}" stroke="${INK}" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M22 40 C32 32 44 34 50 44 C40 44 30 46 22 40Z" fill="${PALETTE.rust}" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="64" cy="18" r="3.5" fill="${INK}"/>
+    <path d="M73 12 L82 14 L74 18Z" fill="${PALETTE.mustard}" stroke="${INK}" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M30 64 L26 76 M40 63 L40 76" stroke="${INK}" stroke-width="3.5" stroke-linecap="round"/>
+    </g>`,
+  hex: () => `
+    <g transform="translate(20 8) scale(.82)">
+    <path d="M40 2 L73 21 L73 59 L40 78 L7 59 L7 21Z" fill="${PALETTE.sage}" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M7 40 L73 40" stroke="${PALETTE.sky}" stroke-width="8"/>
+    <circle cx="40" cy="40" r="14" fill="${PALETTE.paper}" stroke="${INK}" stroke-width="3.5"/>
+    <circle cx="40" cy="40" r="5" fill="${PALETTE.rust}"/>
+    </g>`,
   none: () => '',
 };
 
