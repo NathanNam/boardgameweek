@@ -28,11 +28,11 @@ export const STORE = {
 
 export const ONLINE = { name: 'GameNerdz', url: 'https://www.gamenerdz.com/' };
 
-type Buy = { store: 'gamenerdz' | 'publisher' | 'geekmarket'; kind: 'product' | 'search' };
+type Buy = { store: 'gamenerdz' | 'publisher' | 'geekmarket'; kind: 'product' | 'search'; seller?: string };
 
 /** Link text for a game's buyOnline: `long` for text links, `short` for buttons. */
 export function buyLabel(buy: Buy, publisher: string) {
-  if (buy.store === 'publisher') return { long: `Buy from ${publisher}`, short: publisher };
+  if (buy.store === 'publisher') return { long: `Buy from ${buy.seller ?? publisher}`, short: buy.seller ?? publisher };
   if (buy.store === 'geekmarket') return { long: 'Find a copy on GeekMarket', short: 'GeekMarket' };
   return buy.kind === 'product'
     ? { long: 'Buy online at GameNerdz', short: 'GameNerdz' }

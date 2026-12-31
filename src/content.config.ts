@@ -22,7 +22,7 @@ const art = z.object({
   sup: z.string().max(3).optional(),
   /** Small caps caption along the bottom (rings style). */
   caption: z.string().max(28).optional(),
-  motif: z.enum(['diamond', 'dice', 'meeple', 'cards', 'pawn', 'ball', 'football', 'bolt', 'worm', 'bird', 'hex', 'none']).default('meeple'),
+  motif: z.enum(['diamond', 'dice', 'meeple', 'cards', 'pawn', 'ball', 'football', 'bolt', 'worm', 'bird', 'hex', 'palette', 'clapper', 'none']).default('meeple'),
   background: color.optional(),
 });
 
@@ -67,6 +67,8 @@ const game = z.object({
     url: z.url(),
     kind: z.enum(['product', 'search']).default('product'),
     edition: z.string().optional(),
+    /** Shop name for the button when the publisher sells through another shop, e.g. "Allplay". */
+    seller: z.string().optional(),
   }).optional(),
   /** The round sticker on the box: three short lines. */
   seal: z.tuple([z.string(), z.string(), z.string()]).optional(),
