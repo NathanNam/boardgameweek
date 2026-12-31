@@ -82,6 +82,22 @@ const MOTIFS = {
     <circle cx="40" cy="40" r="14" fill="${PALETTE.paper}" stroke="${INK}" stroke-width="3.5"/>
     <circle cx="40" cy="40" r="5" fill="${PALETTE.rust}"/>
     </g>`,
+  palette: () => `
+    <path d="M42 6 C66 6 80 22 78 40 C77 52 66 52 58 51 C50 50 47 56 51 62 C55 70 48 76 38 75 C16 73 2 58 3 39 C4 20 20 6 42 6Z"
+      fill="${PALETTE.paper}" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
+    <g stroke="${INK}" stroke-width="2.5">
+      <circle cx="21" cy="30" r="7" fill="${PALETTE.rust}"/><circle cx="40" cy="20" r="7" fill="${PALETTE.mustard}"/>
+      <circle cx="60" cy="29" r="7" fill="${PALETTE.sky}"/><circle cx="19" cy="50" r="7" fill="${PALETTE.sage}"/>
+    </g>
+    <circle cx="36" cy="60" r="5" fill="${INK}"/>`,
+  clapper: () => `
+    <g transform="translate(20 8) scale(.82)">
+    <rect x="4" y="32" width="72" height="44" rx="4" fill="${PALETTE.paper}" stroke="${INK}" stroke-width="4"/>
+    <path d="M14 48h52M14 60h34" stroke="${INK}" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="62" cy="62" r="6" fill="${PALETTE.rust}"/>
+    <g transform="rotate(-14 6 30)"><rect x="4" y="14" width="72" height="16" rx="3" fill="${PALETTE.paper}" stroke="${INK}" stroke-width="4"/>
+      <path d="M14 16h10l-6 12H8zM34 16h10l-6 12H28zM54 16h10l-6 12H48z" fill="${INK}"/></g>
+    </g>`,
   none: () => '',
 };
 
