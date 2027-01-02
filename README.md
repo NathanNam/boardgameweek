@@ -1,8 +1,8 @@
 # Board Game of the Week
 
-**One family game and one solo game, every week, picked for what's happening in the world.**
+**[🌐 Visit Board Game of the Week](https://boardgameweek.vercel.app/)**
 
-Live at **https://boardgameweek.vercel.app**
+**One family game and one solo game, every week, picked for what's happening in the world.**
 
 Each issue has:
 
